@@ -13,6 +13,15 @@
 
 .. contents::
 
+Release 0.23.2.rc0 (unpublished)
+================================
+
+* docutils/writers/_html_base.py
+
+  - Encode fallback URI if an image is inserted as <video>.
+    Fixes vulnerability reported by Whitefield Chartier.
+
+
 Release 0.23.1 (2026-11-26)
 ===========================
 
