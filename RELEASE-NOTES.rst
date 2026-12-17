@@ -293,6 +293,12 @@ Misc
    __ https://packages.debian.org/source/trixie/python-docutils
 
 
+Release 0.23.2 (2026-12-17)
+===========================
+
+Bugfixe release. See HISTORY_.
+
+
 Release 0.23.1 (2026-11-26)
 ===========================
 

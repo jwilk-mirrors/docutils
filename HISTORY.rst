@@ -13,8 +13,8 @@
 
 .. contents::
 
-Release 0.23.2.rc0 (unpublished)
-================================
+Release 0.23.2.rc0 (2026-12-17)
+===============================
 
 * docutils/parsers/rst/directives/misc.py
 

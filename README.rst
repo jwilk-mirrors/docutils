@@ -1,5 +1,5 @@
 =========================
- README: Docutils 0.23.1
+ README: Docutils 0.23.2
 =========================
 
 :Author: David Goodger
